@@ -1,0 +1,537 @@
+    /* Professional Footer Styling */
+    .main-footer {
+        background-color: #010a3d; /* Deep Midnight Blue */
+        color: #ffffff;
+        padding: 60px 10% 20px;
+        font-family: 'Inter', sans-serif;
+    }
+
+    .footer-content {
+        display: grid;
+        grid-template-columns: 1.5fr 1fr 1fr;
+        gap: 40px;
+        margin-bottom: 40px;
+    }
+
+    .footer-section h3 {
+        color: #25D366; /* WhatsApp Green Accent */
+        font-size: 18px;
+        margin-bottom: 20px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        border-bottom: 2px solid #25D366;
+        display: inline-block;
+        padding-bottom: 5px;
+    }
+
+    .footer-section p {
+        font-size: 14px;
+        line-height: 1.8;
+        color: #cbd5e1;
+    }
+
+    .footer-links {
+        list-style: none;
+        padding: 0;
+    }
+
+    .footer-links li {
+        margin-bottom: 12px;
+    }
+
+    .footer-links a {
+        color: #cbd5e1;
+        text-decoration: none;
+        font-size: 14px;
+        transition: 0.3s;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .footer-links a:hover {
+        color: #25D366;
+        padding-left: 5px;
+    }
+
+    .footer-bottom {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding-top: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        font-size: 13px;
+        color: #94a3b8;
+    }
+
+    .digital-india-logo {
+        filter: brightness(0) invert(1);
+        width: 100px;
+        opacity: 0.8;
+    }
+
+    /* Social Icons */
+    .social-icons {
+        display: flex;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+    .social-icons a {
+        background: rgba(255,255,255,0.1);
+        width: 35px;
+        height: 35px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        color: white;
+        transition: 0.3s;
+        text-decoration: none;
+    }
+
+    .social-icons a:hover {
+        background: #25D366;
+        transform: translateY(-3px);
+    }
+
+    @media (max-width: 768px) {
+        .footer-content { grid-template-columns: 1fr; }
+        .footer-bottom { flex-direction: column; text-align: center; gap: 15px; }
+    }
+
+    /* Professional Clean & Structured Footer */
+    .main-footer {
+        background-color: #010a3d;
+        color: #ffffff;
+        padding: 50px 0 20px 0;
+        font-family: 'Segoe UI', Arial, sans-serif;
+    }
+
+    .footer-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        padding: 0 30px;
+        flex-wrap: wrap;
+    }
+
+    .footer-section {
+        flex: 1;
+        min-width: 280px; /* Sections को बराबर रखने के लिए */
+        margin-bottom: 30px;
+    }
+
+    .footer-section h3 {
+        color: #25D366;
+        font-size: 17px;
+        margin-bottom: 20px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        font-weight: 700;
+    }
+
+    .footer-section p {
+        font-size: 14px;
+        line-height: 1.7;
+        color: #cbd5e1;
+        padding-right: 20px;
+    }
+
+    .footer-links {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .footer-links li {
+        margin-bottom: 10px;
+    }
+
+    .footer-links a {
+        color: #cbd5e1;
+        text-decoration: none;
+        font-size: 14px;
+        transition: 0.3s;
+    }
+
+    .footer-links a:hover {
+        color: #25D366;
+        padding-left: 5px;
+    }
+
+    /* Bottom Section */
+    .footer-bottom {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        margin-top: 30px;
+        padding: 20px 30px 0;
+        max-width: 1200px;
+        margin-left: auto;
+        margin-right: auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .designer-credit {
+        font-size: 13px;
+        color: #94a3b8;
+    }
+
+    .designer-credit a {
+        color: #25D366;
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+    .designer-credit a:hover {
+        text-decoration: underline;
+    }
+
+    .digital-india-box {
+        text-align: center;
+    }
+
+    .digital-india-logo {
+        filter: brightness(0) invert(1);
+        width: 90px;
+    }
+
+    @media (max-width: 768px) {
+        .footer-container { flex-direction: column; }
+        .footer-bottom { flex-direction: column; text-align: center; gap: 20px; }
+    }
+
+    .main-footer {
+        background-color: #010a3d;
+        color: #ffffff;
+        padding: 50px 0 20px 0;
+        font-family: 'Segoe UI', Arial, sans-serif;
+    }
+
+    .footer-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        padding: 0 40px;
+        flex-wrap: wrap;
+    }
+
+    .footer-section {
+        flex: 1;
+        min-width: 250px;
+        margin-bottom: 30px;
+        display: flex;
+        flex-direction: column; /* यह आइटम्स को एक के नीचे एक रखेगा */
+    }
+
+    .footer-section h3 {
+        color: #25D366;
+        font-size: 18px;
+        margin-bottom: 25px;
+        text-transform: uppercase;
+        font-weight: bold;
+        position: relative;
+    }
+
+    /* हेडिंग के नीचे की लाइन */
+    .footer-section h3::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        bottom: -8px;
+        width: 50px;
+        height: 2px;
+        background: #25D366;
+    }
+
+    .footer-section p {
+        font-size: 14px;
+        line-height: 1.8;
+        color: #cbd5e1;
+        text-align: justify;
+        margin: 0;
+    }
+
+    .footer-links {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column; /* लिस्ट आइटम्स को वर्टिकल रखने के लिए */
+        gap: 12px;
+    }
+
+    .footer-links li {
+        display: block;
+    }
+
+    .footer-links a {
+        color: #cbd5e1;
+        text-decoration: none;
+        font-size: 14px;
+        transition: 0.3s ease;
+    }
+
+    .footer-links a:hover {
+        color: #25D366;
+        padding-left: 5px;
+    }
+
+    /* Bottom Bar Layout Fix */
+    .footer-bottom {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        margin-top: 40px;
+        padding: 25px 40px 0;
+        max-width: 1200px;
+        margin-left: auto;
+        margin-right: auto;
+        display: flex;
+        justify-content: space-between; /* कंटेंट को किनारों पर रखने के लिए */
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .designer-credit {
+        font-size: 13px;
+    }
+
+    .designer-credit a {
+        color: #25D366;
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+    .digital-india-box {
+        text-align: center;
+    }
+
+    .digital-india-logo {
+        filter: brightness(0) invert(1);
+        width: 100px;
+    }
+
+    @media (max-width: 768px) {
+        .footer-container { flex-direction: column; padding: 0 20px; }
+        .footer-bottom { flex-direction: column; text-align: center; gap: 20px; }
+    }
+
+    /* Full Page Fixed Structure Footer */
+    .main-footer {
+        background-color: #010a3d;
+        color: #ffffff;
+        padding: 60px 0 30px 0;
+        font-family: 'Segoe UI', Tahoma, sans-serif;
+        width: 100%;
+    }
+
+    .footer-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 0 20px;
+    }
+
+    /* तीनों बॉक्स का साइज और अलाइनमेंट फिक्स */
+    .footer-section {
+        width: 30%; /* प्रॉपर कॉलम विड्थ */
+        min-width: 280px;
+        margin-bottom: 30px;
+        text-align: left; /* सब कुछ लेफ्ट से शुरू होगा */
+    }
+
+    .footer-section h3 {
+        color: #25D366;
+        font-size: 18px;
+        margin-bottom: 25px;
+        font-weight: bold;
+        text-transform: uppercase;
+        border-bottom: 2px solid rgba(37, 211, 102, 0.2);
+        padding-bottom: 10px;
+        display: block; /* पूरी चौड़ाई लेगा */
+    }
+
+    .footer-section p {
+        font-size: 14px;
+        line-height: 1.8;
+        color: #cbd5e1;
+        margin: 0;
+        padding-right: 15px;
+    }
+
+    /* लिस्ट को एक के नीचे एक लाने के लिए */
+    .footer-links {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .footer-links li {
+        display: block; /* ब्लॉक मतलब एक लाइन में एक ही */
+        margin-bottom: 12px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05); /* हल्का सेपरेशन */
+        padding-bottom: 5px;
+    }
+
+    .footer-links a {
+        color: #cbd5e1;
+        text-decoration: none;
+        font-size: 14px;
+        display: block;
+        transition: 0.3s;
+    }
+
+    .footer-links a:hover {
+        color: #25D366;
+        transform: translateX(5px); /* हल्का सा खिसकेगा */
+    }
+
+    /* नीचे वाली पट्टी का स्ट्रक्चर */
+    .footer-bottom {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        margin-top: 30px;
+        padding: 30px 20px 0;
+        max-width: 1200px;
+        margin-left: auto;
+        margin-right: auto;
+        display: flex;
+        justify-content: space-between; /* कंटेंट किनारों पर रहेगा */
+        align-items: center;
+    }
+
+    .footer-bottom .left-side {
+        flex: 1;
+        text-align: left;
+    }
+
+    .footer-bottom .center-side {
+        flex: 1;
+        text-align: center;
+    }
+
+    .footer-bottom .right-side {
+        flex: 1;
+        text-align: right;
+        color: #cbd5e1;
+        font-size: 13px;
+    }
+
+    .designer-name {
+        color: #25D366;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    .digital-india-img {
+        filter: brightness(0) invert(1);
+        width: 100px;
+    }
+
+    /* मोबाइल के लिए */
+    @media (max-width: 800px) {
+        .footer-section { width: 100%; text-align: center; }
+        .footer-bottom { flex-direction: column; gap: 20px; text-align: center; }
+        .footer-bottom .left-side, .footer-bottom .right-side { text-align: center; }
+        .footer-section h3::after { left: 50%; transform: translateX(-50%); }
+    }
+
+    /* Compact & Professional Footer - No Extra Spaces */
+    .main-footer {
+        background-color: #010a3d;
+        color: #ffffff;
+        padding: 40px 0 20px 0;
+        font-family: 'Segoe UI', Tahoma, sans-serif;
+    }
+
+    .footer-container {
+        max-width: 1100px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        padding: 0 20px;
+    }
+
+    .footer-section {
+        flex: 1;
+        min-width: 250px;
+    }
+
+    .footer-section h3 {
+        color: #25D366;
+        font-size: 16px;
+        margin-bottom: 15px; /* कम मार्जिन */
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+
+    .footer-section p {
+        font-size: 13.5px;
+        line-height: 1.5;
+        color: #cbd5e1;
+        margin: 0;
+        padding-right: 20px;
+    }
+
+    /* List with NO extra space and NO lines */
+    .footer-links {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .footer-links li {
+        margin-bottom: 5px; /* एकदम कम गैप */
+    }
+
+    .footer-links a {
+        color: #cbd5e1;
+        text-decoration: none;
+        font-size: 13.5px;
+        display: block;
+        transition: 0.2s;
+    }
+
+    .footer-links a:hover {
+        color: #25D366;
+    }
+
+    /* Bottom Section Aligned */
+    .footer-bottom {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        margin-top: 30px;
+        padding: 20px 20px 0;
+        max-width: 1100px;
+        margin-left: auto;
+        margin-right: auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .footer-bottom div {
+        font-size: 12.5px;
+        color: #94a3b8;
+    }
+
+    .designer-link {
+        color: #25D366;
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+    .digital-india-img {
+        filter: brightness(0) invert(1);
+        width: 85px;
+    }
+
+    @media (max-width: 768px) {
+        .footer-container { flex-direction: column; text-align: center; }
+        .footer-bottom { flex-direction: column; text-align: center; gap: 15px; }
+        .footer-section { margin-bottom: 25px; }
+}

@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ram Online Service | Digital Cyber Point</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/footer.css">
+    <style>
+        :root {
+            --brand-color: #075E54;
+            --accent-color: #25D366;
+            --dark-grey: #2d3436;
+            --soft-bg: #f8fafc;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            background-color: var(--soft-bg);
+            color: var(--dark-grey);
+            line-height: 1.6;
+        }
+
+        /* Navbar Style */
+        nav {
+            background: white;
+            padding: 15px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-weight: 800;
+            font-size: 22px;
+            color: var(--brand-color);
+            text-transform: uppercase;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #075E54 0%, #128C7E 100%);
+            color: white;
+            padding: 60px 10%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin: 0;
+            font-weight: 800;
+        }
+
+        .hero p {
+            font-size: 18px;
+            opacity: 0.9;
+            max-width: 700px;
+            margin: 15px auto;
+        }
+
+        /* Main Content Area */
+        .main-container {
+            max-width: 1100px;
+            margin: -50px auto 50px;
+            display: grid;
+            grid-template-columns: 1.5fr 1fr;
+            gap: 30px;
+            padding: 0 20px;
+        }
+
+        /* Left Side: Service List */
+        .services-card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+
+        .services-card h2 {
+            color: var(--brand-color);
+            border-bottom: 3px solid var(--accent-color);
+            display: inline-block;
+            margin-bottom: 25px;
+        }
+
+        .grid-services {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .service-item {
+            background: #f1f5f9;
+            padding: 12px 15px;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            transition: 0.3s;
+        }
+        
+        .service-item:hover {
+            background: var(--brand-color);
+            color: white;
+        }
+
+        /* Right Side: Small WhatsApp Form */
+        .whatsapp-section {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            height: fit-content;
+            position: sticky;
+            top: 100px;
+        }
+
+        .whatsapp-section h3 {
+            margin-top: 0;
+            font-size: 20px;
+            color: var(--brand-color);
+            text-align: center;
+        }
+
+        .input-box {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 5px;
+            color: #64748b;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e2e8f0;
+            border-radius: 10px;
+            font-family: inherit;
+            box-sizing: border-box;
+            font-size: 14px;
+        }
+
+        input:focus {
+            border-color: var(--accent-color);
+            outline: none;
+        }
+
+        .send-btn {
+            background: var(--accent-color);
+            color: white;
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 10px;
+            font-weight: 700;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            font-size: 15px;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+        }
+
+        .send-btn:hover {
+            background: #1eb956;
+            transform: scale(1.02);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 850px) {
+            .main-container { grid-template-columns: 1fr; margin-top: 20px; }
+            .hero h1 { font-size: 30px; }
+            .grid-services { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">Ram Online Service</div>
+    <div style="font-size: 14px; font-weight: 600; color: #666;">Open: 7:00 AM - 9:00 PM</div>
+</nav>
+
+<div class="hero">
+    <h1>Your Trusted Digital Partner</h1>
+    <p>We provide fast and reliable online solutions for all your documentation and banking needs. No need to wait in lines, just send us your details!</p>
+</div>
+
+<div class="main-container">
+    <div class="services-card">
+        <h2>Our Expert Services</h2>
+        <p>At <strong>Ram Online Service</strong>, we handle a wide variety of digital tasks with 100% accuracy.</p>
+        
+        <div class="grid-services">
+            <div class="service-item">✅ PAN Card New/Correction</div>
+            <div class="service-item">✅ Aadhar Work & PVC Print</div>
+            <div class="service-item">✅ All Govt. Job Online Forms</div>
+            <div class="service-item">✅ Money Transfer & AEPS</div>
+            <div class="service-item">✅ Caste/Income/Residence Cert.</div>
+            <div class="service-item">✅ Voter ID & Ration Card</div>
+            <div class="service-item">✅ Typing & Document Scanning</div>
+            <div class="service-item">✅ Passport & Visa Forms</div>
+        </div>
+
+        <div style="margin-top: 30px; background: #fff9db; padding: 15px; border-radius: 10px; border-left: 5px solid #fcc419;">
+            <strong>Notice:</strong> High-quality printing and lamination services are available at our physical shop.
+        </div>
+    </div>
+
+    <div class="whatsapp-section">
+        <h3>Instant Submission</h3>
+        <p style="font-size: 12px; text-align:center; color: #777; margin-bottom: 20px;">Send documents directly to our WhatsApp</p>
+        
+        <form id="waForm">
+            <div class="input-box">
+                <label>Full Name</label>
+                <input type="text" id="name" placeholder="Enter your name">
+            </div>
+
+            <div class="input-box">
+                <label>Select Work</label>
+                <select id="service">
+                    <option value="Online Form">Online Form</option>
+                    <option value="PAN Card">PAN Card</option>
+                    <option value="Aadhar Work">Aadhar Work</option>
+                    <option value="Voter Card">Voter Card</option>
+                    <option value="Passbook">Passbook</option>
+                    <option value="Other">Other Document</option>
+                </select>
+            </div>
+
+            <div class="input-box">
+                <label>Short Message</label>
+                <textarea id="msg" rows="2" placeholder="Any instructions?"></textarea>
+            </div>
+
+            <button type="button" class="send-btn" onclick="sendNow()">
+                Submit to WhatsApp
+            </button>
+        </form>
+    </div>
+</div>
+
+<!-- footer  -->
+
+<footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <h3>ABOUT</h3>
+            <p>
+                राम ऑनलाइन सर्विस आपकी सभी डिजिटल जरूरतों के लिए एक भरोसेमंद साथी है। 
+                सालों के अनुभव के साथ, हम आपके घर बैठे ही सहज ऑनलाइन फॉर्म भरना, 
+                बैंकिंग सेवाएं और दस्तावेजों की प्रोसेसिंग जैसी सुविधाएं प्रदान करते हैं।
+            </p>
+        </div>
+
+        <div class="footer-section">
+            <h3>CATEGORIES</h3>
+            <!-- <ul class="footer-links"> -->
+                <li><a href="#">Upload File To Type</a></li>
+                <li><a href="#">Download Your File</a></li>
+                <li><a href="#">Compress Image</a></li>
+                <li><a href="#">Latest Jobs</a></li>
+                <li><a href="#">Admit Cards / Results</a></li>
+            <!-- </ul> -->
+        </div>
+
+        <div class="footer-section">
+            <h3>QUICK LINKS</h3>
+            <!-- <ul class="footer-links"> -->
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Support</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Contact Us</a></li>
+            <!-- </ul> -->
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div>
+            © 2026 <strong>Ram Online Service</strong>. All rights reserved.<br>
+            Designed by: <a href="https://www.linkedin.com/in/shishupal-sahu-4448bb243/" target="_blank" class="designer-link">Shishupal Sahu</a>
+        </div>
+
+        <div style="text-align: center;">
+            <img src="cyberlogo.jpg" class="digital-india-img" alt="Digital India">
+        </div>
+
+        <div style="text-align: right;">
+            Digital India • Power To Empower <br>
+            Secure & Fast
+        </div>
+    </div>
+</footer>
+
+<script>
+function sendNow() {
+    const name = document.getElementById('name').value;
+    const service = document.getElementById('service').value;
+    const msg = document.getElementById('msg').value;
+    const phone = "918676052966"; 
+
+    if(!name) { alert("Please enter your name"); return; }
+
+    const text = `*NEW WORK REQUEST*%0A`
+               + `--------------------------%0A`
+               + `👤 *Name:* ${name}%0A`
+               + `🛠 *Work:* ${service}%0A`
+               + `📝 *Msg:* ${msg}%0A`
+               + `--------------------------%0A`
+               + `_Sending docs below..._`;
+
+    window.open(`https://wa.me/${phone}?text=${text}`, '_blank');
+}
+</script>
+
+</body>
+</html>
